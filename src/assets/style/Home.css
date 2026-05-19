@@ -1,0 +1,237 @@
+.hero-sec {
+    position: relative;
+    background: url('../image/hero.jpg');
+    background-size: cover;
+    background-attachment: fixed; 
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fdfbf7;
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+}
+.hero-sec .container {
+    position: relative;
+    z-index: 2;
+}
+.hero-sub-tag {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #d4af37;
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
+.hero-title {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 3.8rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #fdfbf7;
+    margin-bottom: 1.8rem;
+    letter-spacing: 0.5px;
+}
+.hero-desc {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #cccccc;
+    max-width: 750px;
+    margin: 0 auto 3rem auto;
+}
+.hero-btns {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.btn-hero {
+    background-color: #b45309; 
+    border: 1px solid #b45309;
+    color: #fdfbf7 !important;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.8px;
+    padding: 12px 32px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.4s ;
+}
+.btn-hero:hover {
+    background-color: #d4af37; 
+    transform: translateY(-3px);
+}
+.btn-hero1 {
+    background-color: transparent;
+    border: 1px solid rgba(253, 251, 247, 0.4);
+    color: #fdfbf7 !important;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.8px;
+    padding: 12px 32px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.4s;
+}
+.btn-hero1:hover {
+    background-color: rgba(253, 251, 247, 0.08);
+    color: #d4af37 !important;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 576px) {
+    .hero-sec {
+        background-attachment: scroll; 
+        padding: 80px 0;
+    }
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    .hero-desc {
+        font-size: 0.95rem;
+        margin-bottom: 2.2rem;
+    }
+    .hero-btns {
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+    }
+    .btn-hero, .btn-hero1 {
+        width: 100%;
+        text-align: center;
+        padding: 12px 20px;
+    }
+}
+
+.about-sec {
+    background-color: #0d0d0d;
+    color: #fdfbf7;
+}
+.about-text {
+    max-width: 850px;
+    margin: 0 auto;
+}
+.ab-para {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #cccccc !important;
+    letter-spacing: 0.3px;
+}
+.ab-btn {
+    background-color: transparent;
+    border: 1px solid #b45309; 
+    padding: 0 !important; 
+    border-radius: 30px;
+    cursor: pointer;
+    display: block;
+    margin: 25px auto 0 auto; 
+    transition: all 0.4s ;
+}
+.btn-about {
+    display: inline-block;
+    color: #fdfbf7 !important;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.8px;
+    padding: 12px 32px;
+}
+.ab-btn:hover {
+    background-color: #b45309;
+    transform: translateY(-2px);
+}
+.stat-sec {
+    background-color: #0d0d0d;
+    color: #fdfbf7;
+}
+.stat-box-item {
+    padding: 15px;
+    transition: transform 0.3s ease;
+}
+.stat-box-item:hover {
+    transform: translateY(-4px); 
+}
+.stat-number {
+    font-size: 3.4rem;
+    font-weight: 700;
+    color: #d4af37; 
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+.stat-label {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    color: #a3a3a3;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .ab-para {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+    .stat-number {
+        font-size: 2.3rem;
+    }
+    .stat-label {
+        font-size: 0.75rem;
+        letter-spacing: 1.8px;
+    }
+}
+
+.img-sec {
+    width: 100%;
+    padding: 0 !important; 
+    margin: 0;
+    overflow: hidden;
+    background-color: #0d0d0d;
+}
+.prod-img {
+    width: 100%;
+    height: 500px; 
+    position: relative;
+    overflow: hidden;
+}
+.image-h {
+    width: 100%;
+    height: 100%;
+    display: block;
+    transition: transform 0.8s ease;
+    border-radius: 30px;
+}
+
+@media (max-width: 576px) {
+    .prod-img {
+        height: 240px; 
+    }
+    .image-h {
+        border-radius: 12px; 
+    }
+}
+
+.sec-title {
+    color: #b45309;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

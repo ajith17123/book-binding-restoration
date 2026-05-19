@@ -1,0 +1,125 @@
+.product-sec {
+    background-color: #0d0d0d;
+    color: #fdfbf7;
+    min-height: 100vh;
+}
+.product-sec .section-title {
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: #d4af37;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+.product-subtitle {
+    font-size: 1rem;
+    color: #a3a3a3 !important;
+}
+.product-card {
+    background: rgba(22, 22, 22, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(212, 175, 55, 0.12);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.4s ;
+}
+.product-card:hover {
+    transform: translateY(-6px);
+}
+.product-img-wrapper {
+    position: relative;
+    background-color: #161616;
+    height: 250px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.product-placeholder-img {
+    width: 100%;
+    height: 100%;
+}
+.img-prod {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    transition: transform 0.5s ease;
+}
+.product-card:hover .img-prod {
+    transform: scale(1.08); 
+}
+.product-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #b45309;
+    color: #fdfbf7;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 6px 14px;
+    border-radius: 4px;
+    z-index: 2;
+}
+.product-details {
+    padding: 1.8rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: space-between;
+}
+.product-name {
+    font-weight: 600;
+    font-size: 1.3rem;
+    color: #fdfbf7;
+    margin-bottom: 10px;
+}
+.product-desc-short {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #a3a3a3 !important;
+    margin-bottom: 15px;
+}
+.product-price {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #d4af37;
+}
+.product-action-btn {
+    background-color: transparent;
+    border: 1px solid #b45309;
+    color: #fdfbf7;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    padding: 8px 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.product-action-btn:hover {
+    background-color: #b45309;
+    color: #fdfbf7;
+}
+
+@media (max-width: 768px) {
+    .product-sec .section-title {
+        font-size: 2rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,123 @@
+.footer-sec {
+    background-color: #0d0d0d; 
+    border-top: 1px solid rgba(212, 175, 55, 0.15); 
+    color: #e2e8f0;
+}
+.f-logo {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: #d4af37 !important; 
+    text-decoration: none;
+    letter-spacing: 1px;
+    display: inline-flex;
+    align-items: center;
+    transition: 0.3s ease;
+}
+.f-logo i {
+    color: #b45309; 
+}
+.f-logo:hover {
+    color: #f59e0b !important;
+}
+.f-desc {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: #a3a3a3 !important;
+}
+.f-title {
+    font-family: 'Playfair Display', serif;
+    color: #fdfbf7; /* Antique Off-white */
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+.f-links li {
+    margin-bottom: 12px;
+}
+.foot-text {
+    color: #a3a3a3 !important;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: all 0.3s ease-in-out;
+    display: inline-block;
+}
+.foot-text:hover {
+    color: #d4af37 !important; 
+    transform: translateX(6px); 
+}
+.f-contact {
+    font-size: 0.95rem;
+    padding: 0;
+    margin: 0;
+}
+.f-contact li span {
+    color: #a3a3a3;
+    line-height: 1.6;
+}
+.text-gold {
+    color: #d4af37 !important; 
+}
+.social-icon {
+    width: 38px;
+    height: 38px;
+    background-color: #141414;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #d4af37 !important;
+    text-decoration: none;
+    transition: all 0.3s;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+}
+.social-icon:hover {
+    background-color: #d4af37;
+    color: #0d0d0d !important;
+    transform: translateY(-4px);
+}
+.f-hr {
+    border-top: 1px solid rgba(214, 175, 55, 0.1);
+    opacity: 1;
+}
+.copyright-text {
+    font-size: 0.9rem;
+}
+.text-gold {
+    font-weight: 600;
+}
+.tracking-wider {
+    letter-spacing: 2px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #737373 !important;
+}
+
+@media (max-width: 768px) {
+    .f-title {
+        margin-bottom: 1.5rem !important;
+    }
+    .foot-text:hover {
+        transform: none; 
+    }
+    .f-links, .f-contact {
+        align-items: center !important;
+        text-align: center !important;
+        width: 100%;
+    }
+}
+    
+
+
+
+
+
+
+
+
+
+

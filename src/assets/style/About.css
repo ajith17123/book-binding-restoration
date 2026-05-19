@@ -1,0 +1,106 @@
+.about-sec, .pap-sec {
+    background-color: #0d0d0d; 
+    color: #fdfbf7;
+}
+.about-title {
+    font-weight: 700;
+    font-size: 2.6rem;
+    color: #d4af37;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+}
+.about-desc {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: #a3a3a3 !important; 
+    text-align: justify;
+    text-justify: inter-word;
+}
+.spec-card {
+    background: rgba(20, 20, 20, 0.7);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(212, 175, 55, 0.12);
+    border-radius: 16px;
+    padding: 2.8rem 2.2rem;
+    height: 100%;
+    transition: all 0.4s;
+}
+.spec-card:hover {
+    border-color: #d4af37; 
+    transform: translateY(-5px);
+}
+.spec-card-title {
+    font-weight: 600;
+    font-size: 1.35rem;
+    color: #fdfbf7;
+    letter-spacing: 1px;
+    padding-bottom: 12px;
+}
+.spec-list li {
+    font-size: 0.95rem;
+    color: #cccccc;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+}
+.spec-list li i {
+    color: #d4af37;
+    margin-right: 10px;
+    font-size: 1.05rem;
+}
+.doc-list {
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: #d4af37 !important;
+    letter-spacing: 0.5px;
+}
+.binding-badge-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 0;
+}
+.binding-badge {
+    color: #cccccc;
+    border-radius: 4px;
+    font-size: 0.9rem !important;
+    list-style: none;
+}
+.binding-badge:hover {
+    color: #fdfbf7;
+}
+
+@media (max-width: 768px) {
+    .about-title {
+        font-size: 2rem;
+    }
+    .about-desc {
+        font-size: 0.95rem;
+        text-align: justify;
+    }
+}
+
+.a-par-t {
+    color: #b3b3b3 !important; 
+    display: inline-block;
+    margin-top: 4px;
+    letter-spacing: 0.3px;
+    font-weight: 400;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

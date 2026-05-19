@@ -1,0 +1,64 @@
+.nav-sec {
+    background-color: #0d0d0d;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+}
+.navbar {
+    padding: 0.8rem 2rem !important;
+}
+.navbar-brand {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: #d4af37 !important; 
+    letter-spacing: 1.5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s ease;
+}
+.navbar-brand i {
+    font-size: 1.5rem;
+    color: #b45309; 
+}
+.navbar-brand:hover {
+    color: #f59e0b !important; 
+}
+.navbar-nav .nav-item {
+    margin: 0 10px;
+}
+.navbar-nav .nav-link {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    color: #a3a3a3 !important; 
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    padding: 8px 0 !important;
+    position: relative;
+    transition: color 0.3s ease;
+}
+.navbar-nav .nav-link i {
+    font-size: 1.2rem;
+    color: #d4af37 !important;
+    transition: all 0.3s ease;
+}
+.navbar-nav .nav-item:hover .nav-link i {
+    color: #f59e0b !important;
+    transform: scale(1.15);
+}
+.navbar-nav .nav-item:hover .nav-link {
+    color: #fdfbf7 !important; 
+}
+.navbar-toggler {
+    border: 1px solid rgba(212, 175, 55, 0.4) !important;
+    padding: 6px 10px !important;
+}
+
+
+
+
+
+
+

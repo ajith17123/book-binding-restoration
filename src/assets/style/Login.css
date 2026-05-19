@@ -1,0 +1,129 @@
+.login-sec {
+    background-color: #121212; 
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    color: #fdfbf7; 
+}
+.section-title {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #d4af37; 
+    text-transform: uppercase;
+    margin-bottom: 3rem;
+}
+.auth-container {
+    align-items: stretch;
+}
+.auth-card {
+    background: rgba(26, 26, 26, 0.65);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(214, 175, 55, 0.15); 
+    padding: 3rem 2.5rem;
+    border-radius: 1rem !important; 
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: all 0.4s;
+}
+.auth-card:hover {
+    transform: translateY(-5px);
+    border-color: #d4af37; 
+}
+.login-side {
+    border-left: 4px solid #b45309; 
+}
+.signup-side {
+    border-right: 4px solid #d4af37;
+}
+.auth-title {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #fdfbf7;
+    margin-bottom: 0.5rem;
+}
+.auth-subtitle {
+    color: #a3a3a3;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 2.5rem;
+}
+.auth-input {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333333 !important;
+    color: #fdfbf7 !important;
+    padding: 0.85rem 1.2rem;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+.auth-input::placeholder {
+    color: #666666;
+}
+.auth-btn {
+    width: 100%;
+    padding: 0.9rem;
+    border: none;
+    border-radius: 50px; 
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+}
+.btn-login {
+    background-color: #b45309; 
+    color: #fdfbf7;
+}
+.btn-login:hover {
+    background-color: #92400e;
+    transform: scale(1.02);
+}
+.btn-signup {
+    background-color: #d4af37; 
+    color: #0d0d0d;
+}
+.btn-signup:hover {
+    background-color: #f59e0b;
+    transform: scale(1.02);
+}
+.auth-switch {
+    font-size: 0.9rem;
+    color: #a3a3a3;
+    text-align: center;
+    margin-top: 1.5rem;
+}
+.auth-switch a {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.auth-switch a:hover {
+    color: #f59e0b;
+    text-decoration: underline;
+}
+.back-home {
+    color: #a3a3a3;
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+.back-home:hover {
+    color: #d4af37;
+    transform: translateX(-3px);
+}
+
+
+
+
+
+
